@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<script>try{if(localStorage.getItem('loggedIn')!=='yes')location.replace('login.html')}catch(e){}</script>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineFlow | Dashboard</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2 class="sidebar-logo">
+
+            RoutineFlow
+
+        </h2>
+
+        <ul>
+            <li><a href="home.html">🏠 Home</a></li>
+            <li class="active"><a href="dashboard.html">📋 Dashboard</a></li>
+            <li><a href="calendar.html">📅 Calendar</a></li>
+            <li><a href="flowai.html">🤖 Flow AI</a></li>
+            <li><a href="statistics.html">📊 Statistics</a></li>
+            <li><a href="profile.html">👤 Profile</a></li>
+            <li><a href="settings.html">⚙️ Settings</a></li>
+            <li><a href="login.html" class="logout-link">🚪 Log out</a></li>
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="topbar">
+
+           <div>
+
+    <h1>
+
+     <span id="dashGreeting">Hello</span>, <span id="displayName">User</span> 👋
+
+    </h1>
+
+    <p class="welcome-text">
+
+        Here's your schedule for today.
+
+    </p>
+
+</div>
+
+<div class="top-buttons">
+
+    <button class="secondary-btn">
+
+        AI Generate
+
+    </button>
+
+    <button class="primary-btn" id="addTaskBtn">
+
+    + Add Task
+
+</button>
+
+</div>
+
+        </div>
+
+        <div class="dashboard-grid">
+
+           <!-- Today's Schedule -->
+
+<div class="dashboard-card">
+
+    <h2>Today's Schedule</h2>
+
+    <h3>Today's Progress</h3>
+
+    <div class="progress-bar">
+
+        <div id="progressFill" class="progress-fill"></div>
+
+    </div>
+
+    <p id="progressText">
+
+        0 / 0 Tasks Completed
+
+    </p>
+
+    <br>
+
+    <div id="taskList">
+
+    </div>
+
+</div>
+
+            <!-- AI Planner -->
+
+            <div class="dashboard-card">
+
+               <h2>Flow AI</h2>
+
+<p>
+
+    Describe your day naturally.
+
+</p>
+
+<textarea
+class="ai-input"
+placeholder="Example:
+
+I have a Math exam tomorrow.
+Football practice at 5 PM.
+I want at least 2 hours of studying.
+Sleep by 10:30 PM."></textarea>
+
+<button class="primary-btn ai-button">
+
+    Generate My Day
+
+</button>
+
+            </div>
+
+            <!-- Progress -->
+
+            <div class="dashboard-card">
+
+                <h2>Progress</h2>
+
+                <h1>
+
+                    78%
+
+                </h1>
+
+                <p>
+
+                    Weekly Completion
+
+                </p>
+
+            </div>
+
+            <!-- Notes -->
+
+            <div class="dashboard-card">
+
+                <h2>Quick Notes</h2>
+
+                <p>
+
+                    • Buy notebook
+
+                </p>
+
+                <p>
+
+                    • Finish Science
+
+                </p>
+
+                <p>
+
+                    • Football at 5 PM
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Add Task Popup -->
+
+<div class="modal" id="taskModal">
+
+    <div class="modal-box">
+
+        <h2>Add New Task</h2>
+
+        <input
+        type="text"
+        id="taskName"
+        placeholder="Task Name">
+
+        <input
+        type="time"
+        id="taskTime">
+
+       <button
+class="primary-btn save-task"
+id="saveTaskBtn">
+
+            Save Task
+
+        </button>
+
+    </div>
+
+</div>
+
+<div id="toast">
+
+    Task Added Successfully!
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>

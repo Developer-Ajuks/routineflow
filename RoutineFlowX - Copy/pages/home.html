@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<script>try{if(localStorage.getItem('loggedIn')!=='yes')location.replace('login.html')}catch(e){}</script>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RoutineFlow | Home</title>
+
+<link rel="stylesheet" href="../style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="home-page">
+
+<a href="login.html" class="logout-link">🚪 Log out</a>
+
+<div class="welcome-section">
+
+<h4 id="greeting">
+
+Good Evening
+
+</h4>
+
+<h1>
+
+<span id="displayName">
+
+FlowMaster
+
+</span>
+
+</h1>
+
+<p id="liveTime">
+
+00:00 PM
+
+</p>
+
+</div>
+
+<div class="quote-box">
+
+<p>
+
+"The future depends on what you do today."
+
+</p>
+
+</div>
+
+<a href="dashboard.html">
+
+<button class="continue-btn">
+
+▶ Continue Today's Routine
+
+</button>
+
+</a>
+
+<div class="quick-header">
+
+<h2 class="quick-title">
+
+Quick Actions
+
+</h2>
+
+<div class="quick-nav">
+
+<button id="leftBtn">◀</button>
+
+<button id="rightBtn">▶</button>
+
+</div>
+
+</div>
+
+<div class="quick-wrapper">
+
+<div class="quick-grid" id="quickGrid">
+
+<a href="dashboard.html" class="quick-card">
+<div class="quick-icon">📋</div>
+<h3>Dashboard</h3>
+</a>
+
+<a href="calendar.html" class="quick-card">
+<div class="quick-icon">📅</div>
+<h3>Calendar</h3>
+</a>
+
+<a href="flowai.html" class="quick-card">
+<div class="quick-icon">🤖</div>
+<h3>Flow AI</h3>
+</a>
+
+<a href="statistics.html" class="quick-card">
+<div class="quick-icon">📊</div>
+<h3>Statistics</h3>
+</a>
+
+<a href="settings.html" class="quick-card">
+<div class="quick-icon">⚙️</div>
+<h3>Settings</h3>
+</a>
+
+<a href="profile.html" class="quick-card">
+<div class="quick-icon">👤</div>
+<h3>Profile</h3>
+</a>
+
+</div>
+
+</div>
+
+<div class="activity-box">
+
+<h2>
+
+Recent Activity
+
+</h2>
+
+<div class="activity">
+
+✅ Created Account
+
+</div>
+
+<div class="activity">
+
+🔥 Logged into RoutineFlow
+
+</div>
+
+<div class="activity">
+
+📅 Ready to start your day
+
+</div>
+
+</div>
+
+<div class="home-bottom">
+
+<div class="mini-card">
+
+<h3>🔥 Current Streak</h3>
+
+<h1>18</h1>
+
+<p>Days</p>
+
+</div>
+
+<div class="mini-card">
+
+<h3>⭐ Productivity</h3>
+
+<h1>92%</h1>
+
+<p>This Week</p>
+
+</div>
+
+<div class="mini-card">
+
+<h3>🎯 Today's Goal</h3>
+
+<p>Complete all planned tasks.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>
