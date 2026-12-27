@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<script>try{if(localStorage.getItem('loggedIn')!=='yes')location.replace('login.html')}catch(e){}</script>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RoutineFlow | Settings</title>
+
+<link rel="stylesheet" href="../style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2 class="sidebar-logo">RoutineFlow</h2>
+
+        <ul>
+            <li><a href="home.html">🏠 Home</a></li>
+            <li><a href="dashboard.html">📋 Dashboard</a></li>
+            <li><a href="calendar.html">📅 Calendar</a></li>
+            <li><a href="flowai.html">🤖 Flow AI</a></li>
+            <li><a href="statistics.html">📊 Statistics</a></li>
+            <li><a href="profile.html">👤 Profile</a></li>
+            <li class="active"><a href="settings.html">⚙️ Settings</a></li>
+            <li><a href="login.html" class="logout-link">🚪 Log out</a></li>
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="profile-hero">
+
+            <div>
+
+                <h1>⚙️ Settings</h1>
+
+                <p>Customize your RoutineFlow experience.</p>
+
+            </div>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h2>🎨 Appearance</h2>
+
+            <p>Choose your preferred theme.</p>
+
+            <br>
+
+            <button class="primary-btn" id="lightTheme">
+
+                ☀️ Light Mode
+
+            </button>
+
+            <br><br>
+
+            <button class="secondary-btn" id="darkTheme">
+
+                🌙 Dark Mode
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>

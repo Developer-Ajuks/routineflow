@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<script>try{if(localStorage.getItem('loggedIn')!=='yes')location.replace('login.html')}catch(e){}</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineFlow | Flow AI</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="flowai-page">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                RoutineFlow
+            </div>
+
+            <nav>
+                <a href="home.html">🏠 Home</a>
+                <a href="dashboard.html">📋 Dashboard</a>
+                <a href="calendar.html">📅 Calendar</a>
+                <a href="flowai.html" class="active">🤖 Flow AI</a>
+                <a href="statistics.html">📊 Statistics</a>
+                <a href="profile.html">👤 Profile</a>
+                <a href="settings.html">⚙️ Settings</a>
+                <a href="login.html" class="logout-link">🚪 Log out</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN FLOW AI -->
+
+        <main class="flowai-main">
+
+            <div class="flowai-header">
+
+                <div>
+
+                    <span class="ai-label">✦ FLOW AI</span>
+
+                    <h1>Your personal routine planner.</h1>
+
+                    <p>
+                        Tell Flow AI about your day, your goals, or anything
+                        you need help organizing.
+                    </p>
+
+                </div>
+
+                <div class="ai-orb">
+                    ✦
+                </div>
+
+            </div>
+
+
+            <!-- CHAT AREA -->
+
+            <section class="ai-chat">
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="ai-message message">
+
+                        <div class="message-icon">
+                            ✦
+                        </div>
+
+                        <div class="message-content">
+
+                            <strong>Flow AI</strong>
+
+                            <p>
+                                Hey! I'm Flow AI 👋
+                                <br><br>
+                                Tell me what your day looks like and I'll
+                                help you organize it into a routine.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK PROMPTS -->
+
+                <div class="quick-prompts">
+
+                    <button onclick="sendQuickPrompt('Build me a routine for today')">
+                        📅 Build my routine
+                    </button>
+
+                    <button onclick="sendQuickPrompt('Help me organize my study time')">
+                        📚 Study plan
+                    </button>
+
+                    <button onclick="sendQuickPrompt('Help me plan my day')">
+                        ⚡ Plan my day
+                    </button>
+
+                </div>
+
+
+                <!-- INPUT -->
+
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="aiInput"
+                        placeholder="Tell Flow AI what you need..."
+                        autocomplete="off"
+                    >
+
+                    <button id="sendAI">
+                        ➤
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/script.js"></script>
+    <script src="../js/flow-ai.js"></script>
+
+</body>
+
+</html>
